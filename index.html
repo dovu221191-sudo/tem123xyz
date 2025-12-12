@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Redirecting…</title>
+    <script>
+      (function(){
+        var path = location.pathname.replace(/^\/+|\/+$/g,'');
+        var id = path || null;
+
+        if(!id){
+          var q = new URLSearchParams(location.search);
+          id = q.get('id') || '';
+        }
+
+        if(!id) id = 'TS00001';
+
+        var target = 'https://script.google.com/macros/s/AKfycbwTpKBd3b0jOruzsRENQO8OFwuScvrK6cN50BoqxrUimYCsWjh4oXun6ccA0Hmv32B3/exec?id=' + encodeURIComponent(id);
+
+        location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    Redirecting…
+  </body>
+</html>
